@@ -1,0 +1,146 @@
+export const translations = {
+  fr: {
+    nav: {
+      home: 'Accueil',
+      about: 'À propos',
+      skills: 'Compétences',
+      experience: 'Expérience',
+      projects: 'Projets',
+      contact: 'Contact',
+    },
+    hero: {
+      greeting: 'Bonjour, je suis',
+      name: 'Mouhamad Kounta',
+      title: 'Data Scientist & Développeur Full-Stack',
+      description: 'Passionné par la transformation de données complexes en solutions élégantes et par la création d\'applications web robustes.',
+      button: 'Découvrir mon travail',
+    },
+    about: {
+      title: 'À propos de moi',
+      p1: 'Bonjour ! Je suis Mouhamad, un Data Scientist et Développeur Full-Stack avec une passion profonde pour la transformation de problèmes complexes en solutions élégantes et conviviales. Mon parcours dans la technologie a été guidé par une curiosité implacable et le désir de construire des choses qui font la différence.',
+      p2: 'Que je manipule des données pour découvrir des informations cachées ou que j\'architecture une application full-stack, je m\'épanouis dans le défi de créer des produits efficaces, évolutifs and percutants.',
+    },
+    skills: {
+      title: 'Compétences',
+      description: 'Voici les technologies et outils avec lesquels je travaille régulièrement :',
+      languages: 'Langages & Frameworks',
+      frameworks: 'Frameworks & Librairies',
+      other: 'Autres Compétences',
+      tools: 'Outils & Plateformes',
+    },
+    experience: {
+      title: 'Expérience Professionnelle',
+      dataScientist: 'Data Scientist Stagiaire',
+      nicomatic: 'Nicomatic',
+      dateNicomatic: 'Avril 2024 - Présent',
+      tasksNicomatic: [
+        'Développement d\'un dashboard de suivi de production avec Power BI.',
+        'Création d\'un modèle de prédiction de la demande avec Python (Scikit-learn, TensorFlow).',
+        'Automatisation de la collecte et du nettoyage des données.',
+      ],
+      fullstack: 'Développeur Full-Stack (Auto-entrepreneur)',
+      freelance: 'Freelance',
+      dateFreelance: 'Juin 2023 - Présent',
+      tasksFreelance: [
+        'Conception et développement d\'applications web complètes pour divers clients.',
+        'Création d\'API RESTful robustes avec Node.js et Express.',
+        'Développement d\'interfaces utilisateur réactives avec React et Tailwind CSS.',
+      ],
+    },
+    projects: {
+      title: 'Projets Récents',
+      kountacv: {
+        title: 'Portfolio V2',
+        description: 'La deuxième version de mon portfolio, construite avec React, TypeScript et Tailwind CSS pour une expérience moderne et réactive.',
+      },
+      netflix: {
+        title: 'Clone Netflix',
+        description: 'Un clone de l\'interface de Netflix développé avec React et utilisant l\'API TMDB pour récupérer les données des films et séries.',
+      },
+      wildlife: {
+        title: 'Wildlife Tracker',
+        description: 'Une application de suivi de la faune utilisant React Native et une base de données Firebase pour la géolocalisation en temps réel.',
+      },
+    },
+    contact: {
+      title: 'Contactez-moi',
+      description: 'N\'hésitez pas à me contacter pour toute collaboration ou question. Je suis toujours ouvert à de nouvelles opportunités !',
+      name: 'Nom',
+      email: 'Email',
+      message: 'Message',
+      button: 'Envoyer le message',
+    },
+  },
+  en: {
+    nav: {
+      home: 'Home',
+      about: 'About',
+      skills: 'Skills',
+      experience: 'Experience',
+      projects: 'Projects',
+      contact: 'Contact',
+    },
+    hero: {
+      greeting: 'Hello, I\'m',
+      name: 'Mouhamad Kounta',
+      title: 'Data Scientist & Full-Stack Developer',
+      description: 'Passionate about turning complex data into elegant solutions and building robust web applications.',
+      button: 'Discover my work',
+    },
+    about: {
+      title: 'About Me',
+      p1: 'Hello! I\'m Mouhamad, a Data Scientist and Full-Stack Developer with a deep passion for turning complex problems into elegant, user-friendly solutions. My journey in technology has been driven by a relentless curiosity and a desire to build things that make a difference.',
+      p2: 'Whether I\'m wrangling data to uncover hidden insights or architecting a full-stack application, I thrive on the challenge of creating efficient, scalable, and impactful products.',
+    },
+    skills: {
+      title: 'Skills',
+      description: 'Here are the technologies and tools I work with regularly:',
+      languages: 'Languages & Frameworks',
+      frameworks: 'Frameworks & Libraries',
+      other: 'Other Skills',
+      tools: 'Tools & Platforms',
+    },
+    experience: {
+      title: 'Work Experience',
+      dataScientist: 'Data Scientist Intern',
+      nicomatic: 'Nicomatic',
+      dateNicomatic: 'April 2024 - Present',
+      tasksNicomatic: [
+        'Developed a production monitoring dashboard with Power BI.',
+        'Created a demand forecasting model with Python (Scikit-learn, TensorFlow).',
+        'Automated data collection and cleaning processes.',
+      ],
+      fullstack: 'Full-Stack Developer (Freelance)',
+      freelance: 'Freelance',
+      dateFreelance: 'June 2023 - Present',
+      tasksFreelance: [
+        'Designed and developed complete web applications for various clients.',
+        'Built robust RESTful APIs with Node.js and Express.',
+        'Developed responsive user interfaces with React and Tailwind CSS.',
+      ],
+    },
+    projects: {
+      title: 'Recent Projects',
+      kountacv: {
+        title: 'Portfolio V2',
+        description: 'The second version of my portfolio, built with React, TypeScript, and Tailwind CSS for a modern and responsive experience.',
+      },
+      netflix: {
+        title: 'Netflix Clone',
+        description: 'A clone of the Netflix interface developed with React and using the TMDB API to fetch movie and series data.',
+      },
+      wildlife: {
+        title: 'Wildlife Tracker',
+        description: 'A wildlife tracking application using React Native and a Firebase database for real-time geolocation.',
+      },
+    },
+    contact: {
+      title: 'Contact Me',
+      description: 'Feel free to contact me for any collaboration or questions. I\'m always open to new opportunities!',
+      name: 'Name',
+      email: 'Email',
+      message: 'Message',
+      button: 'Send Message',
+    },
+  },
+};
